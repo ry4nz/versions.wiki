@@ -9,7 +9,7 @@
 | ETCD_COMMIT | https://www.github.com/etcd-io/etcd | v3.5.13 | v3.5.14 | :x: |
 | GATEKEEPER_VERSION | https://www.github.com/open-policy-agent/gatekeeper | v3.14.2 | v3.16.3 | :x: |
 | KUBE_GMSA_WEBHOOK_VER | https://www.github.com/kubernetes-sigs/windows-gmsa | v0.8.0 | v0.8.0 | :white_check_mark: |
-| KUBE_INGRESS_CONTROLLER_VER | https://www.github.com/kubernetes/ingress-nginx | v1.10.1 | controller-1.11.0 | :x: |
+| KUBE_INGRESS_CONTROLLER_VER | https://www.github.com/kubernetes/ingress-nginx | v1.10.1 | v1.11.0 | :x: |
 | KUBE_STATE_METRICS_VERSION | https://www.github.com/kubernetes/kube-state-metrics | v2.12.0 | v2.12.0 | :white_check_mark: |
 | METALLB_VERSION | https://www.github.com/metallb/metallb | v0.14.5 | v0.14.5 | :white_check_mark: |
 | MULTUS_CNI_VERSION | https://www.github.com/k8snetworkplumbingwg/multus-cni | e2e8cfb | v4.0.2 | :x: |
